@@ -1,0 +1,12 @@
+# Database files
+backend/database.db
+backend/database.db-journal
+
+# PHP portable installation
+php/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
