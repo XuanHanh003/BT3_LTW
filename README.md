@@ -83,4 +83,5 @@ http://localhost:8000/frontend/index.php
 - Database được lưu tại: `backend/database.db`
 - Không cần cài đặt MySQL/MariaDB
 - Server chạy trên port 8000 (có thể thay đổi trong `start.bat`)
-
+.\auto_install_php.bat
+.\start.bat
